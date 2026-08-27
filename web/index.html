@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dead District</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Dead District</h1>
+        <button id="end-turn-button">Terminer le tour</button>
+    </header>
+
+    <main class="layout">
+        <section>
+            <h2>Carte</h2>
+            <div id="map" class="map"></div>
+        </section>
+
+        <aside>
+            <section class="panel">
+                <h2>État de la partie</h2>
+                <div id="game-status"></div>
+            </section>
+
+            <section class="panel">
+                <h2>Actions</h2>
+                <div id="actions">
+                    <p>Sélectionne une porte ou un zombie.</p>
+
+                    <button id="open-door-button" hidden>
+                        Ouvrir la porte
+                    </button>
+
+                    <button id="close-door-button" hidden>
+                        Fermer la porte
+                    </button>
+
+                    <button id="barricade-door-button" hidden>
+                        Barricader la porte
+                    </button>
+
+                    <button id="enter-door-button" hidden>
+                        Traverser la porte
+                    </button>
+
+                    <button id="attack-button" hidden>
+                        Attaquer au couteau
+                    </button>
+
+                    <button id="shoot-button" hidden>
+                        Tirer au pistolet
+                    </button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Journal</h2>
+                <pre id="log"></pre>
+            </section>
+        </aside>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+</html>
